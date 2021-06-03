@@ -78,3 +78,5 @@ It should print the information of the Keycloak server that the script requests 
   - as the average token size for successful requests are `~1000`, the one that failed is around `55000 - 60000`.
   - a related issue thread:
     - https://issues.redhat.com/browse/KEYCLOAK-1268?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel
+- In order to reduce the size of the token, is it possible to grant realm-specific roles to the custom service account?
+  - https://github.com/keycloak/keycloak-documentation/blob/master/server_admin/topics/admin-console-permissions/master-realm.adoc#realm-specific-roles
