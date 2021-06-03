@@ -72,3 +72,9 @@ It should print the information of the Keycloak server that the script requests 
 - The script works with the default client `admin-cli` in the Master realm.
 - The script does not work with the new client created with the exported JSON of working client `admin-cli`.
 - The script works with a custom client in `Keycloak 13.0.1`, but `Redhat Single Sign-on 7.4.4.GA`.
+
+**Possible Approach**:
+- We suspect that this issue comes from the large token size within the keycloak instance having a large number of realms.
+  - as the average token size for successful requests are `~1000`, the one that failed is around 55000 - 60000.
+  - a possible related issue thread:
+    https://issues.redhat.com/browse/KEYCLOAK-1268?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel
