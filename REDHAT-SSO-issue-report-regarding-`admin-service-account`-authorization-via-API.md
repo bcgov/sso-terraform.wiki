@@ -85,16 +85,16 @@ It should print the information of the Keycloak server that the script requests 
 **Approach Applied**:
 - We resolved this issue by giving specific clients' roles to the service account.
 - To give clients' roles to the service account and apply, follow the steps below:
-  1. Create a new client using the openid-connect protocol in Master realm.
-  1. Set Access Type to `confidential`.
-  1. Set `Standard Flow Enabled` to `OFF`.
-  1. Set `Direct Access Grants Enabled` to `OFF`.
-  1. Set `Service Accounts` Enabled to `ON`.
-  1. In the `Service Account Roles` tab
-    1. Select a specific client in the `Client Roles` section and assign all roles available for the client.
-    1. Repeat the step above for other target realm clients.
-  1. In the `Scope` tab
-    1. Select a specific client in the `Client Roles` section and assign all roles available for the client.
-    1. Repeat the step above for other target realm clients.
+1. Create a new client using the openid-connect protocol in Master realm.
+1. Set Access Type to `confidential`.
+1. Set `Standard Flow Enabled` to `OFF`.
+1. Set `Direct Access Grants Enabled` to `OFF`.
+1. Set `Service Accounts` Enabled to `ON`.
+1. In the `Service Account Roles` tab
+   1. Select a specific client in the `Client Roles` section and assign all roles available for the client.
+   1. Repeat the step above for other target realm clients.
+1. In the `Scope` tab
+   1. Select a specific client in the `Client Roles` section and assign all roles available for the client.
+   1. Repeat the step above for other target realm clients.
 - Do not grant the `admin` role to the service account to avoid large token size.
 - The proxy realm client name is `<realm_name>-realm`.
