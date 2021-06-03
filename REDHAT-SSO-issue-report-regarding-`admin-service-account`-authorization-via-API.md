@@ -77,4 +77,4 @@ It should print the information of the Keycloak server that the script requests 
 - We suspect that this issue comes from the large token size within the keycloak instance having a large number of realms.
   - as the average token size for successful requests are `~1000`, the one that failed is around `55000 - 60000`.
   - a related issue thread:
-    https://issues.redhat.com/browse/KEYCLOAK-1268?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel
+    - https://issues.redhat.com/browse/KEYCLOAK-1268?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel
